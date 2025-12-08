@@ -6,7 +6,7 @@ pub fn fetch_products(_settings: &Settings) -> Vec<Product> {
         Product {
             id: 1,
             name: "Google Pixel 10 256GB - Indigo - Unlocked Android Smartphone with Gemini".to_string(),
-            price: 1,229.99,
+            price: 1229.99,
             description: "Google Pixel 10 keeps you one step ahead, even on your busiest days. Breeze through heavy workloads and multitasking thanks to its powerful Tensor G5 chip, advanced AI, and 12GB RAM. You can read comfortably and switch apps smoothly on its bright 6.3-inch 120Hz Actua display. Plus, with a battery that lasts for days, you’re always ready to tackle what’s next.".to_string(),
             image: "/pixel10.jpg".to_string()
         },
