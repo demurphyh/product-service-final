@@ -43,7 +43,7 @@ pub fn fetch_products(_settings: &Settings) -> Vec<Product> {
             name: "Samsung 55 U8200F Series 4K UHD HDR LED Tizen OS Smart TV (UN55U8200FFXZC) - 2025".to_string(),
             price: 579.99,
             description: "Elevate your home entertainment with the Samsung Tizen OS smart TV. Featuring stunning 4K ultra HD resolution and HDR technology, it delivers vibrant, lifelike images with remarkable clarity. The 60Hz refresh rate combined with Motion Xcelerator technology ensures smooth, fluid visuals. The built-in speakers provide rich, immersive sound.".to_string(),
-            image: "/tug.jpg".to_string()
+            image: "/samsungtv.jpg".to_string()
         },
         Product {
             id: 7,
